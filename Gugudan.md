@@ -6,9 +6,6 @@
 * 배열, 메소드, 클래스를 활용해 프로그래밍하는 방법
 
 
-***
-
-
 ### 단축키
 
 1. ctrl + N : Create new project, class
@@ -17,4 +14,10 @@
 4. alt + 아래/위 화살표 : 한 줄 이동
 5. Sysout + ctrl + space : System.out.println();
 6. //~~ : 주석
-7. /* ~~ */ : 문단 전체 주석 처리
+7. /* ~~ */ : 문단 전체 주석 처리 
+
+
+
+### 클래스 (class)
+
+> package -> class -> method
