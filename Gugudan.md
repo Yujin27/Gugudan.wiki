@@ -20,4 +20,5 @@
 
 ### 클래스 (class)
 
-> package -> class -> method
+* package -> class -> method
+* class는 대문자, method는 소문자로 시작
