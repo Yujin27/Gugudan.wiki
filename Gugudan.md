@@ -7,6 +7,7 @@
 
 
 ### 단축키
+* Window 기준
 
 1. `ctrl + N` : Create new project, class
 2. `ctrl + F11` : 실행(run)
